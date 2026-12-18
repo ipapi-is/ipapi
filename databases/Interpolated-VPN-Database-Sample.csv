@@ -1,501 +1,501 @@
 startIp,endIp,ipVersion,serviceName,serviceUrl
-195.210.113.0,195.210.113.255,4,ExpressVPN,https://expressvpn.com
-187.13.133.0,187.13.133.255,4,NordVPN,https://nordvpn.com
-217.216.69.128,217.216.69.255,4,NordVPN,https://nordvpn.com
-103.192.80.160,103.192.80.191,4,NordVPN,https://nordvpn.com
-23.234.74.128,23.234.74.159,4,MullvadVPN,https://mullvad.net
-181.214.165.0,181.214.165.255,4,Private Internet Access,https://privateinternetaccess.com
-89.45.224.0,89.45.224.127,4,ProtonVPN,https://protonvpn.com
-147.90.230.0,147.90.230.255,4,Private Internet Access,https://privateinternetaccess.com
-213.152.186.0,213.152.187.255,4,AirVPN,https://airvpn.org
-187.40.245.0,187.40.245.127,4,NordVPN,https://nordvpn.com
-156.59.52.0,156.59.52.127,4,Hide.me VPN,https://hide.me
-146.70.12.0,146.70.12.127,4,CyberGhostVPN,https://cyberghostvpn.com
-217.138.216.128,217.138.216.191,4,ProtonVPN,https://protonvpn.com
-134.82.75.0,134.82.75.255,4,ProtonVPN,https://protonvpn.com
-193.36.223.0,193.36.223.255,4,ExpressVPN,https://expressvpn.com
-84.233.178.128,84.233.178.255,4,Avast VPN,https://www.avast.com/secureline-vpn
-45.149.3.0,45.149.3.127,4,Surfshark,https://surfshark.com
-138.199.56.0,138.199.56.127,4,NordVPN,https://nordvpn.com
-135.136.66.0,135.136.66.255,4,Private Internet Access,https://privateinternetaccess.com
-156.59.198.0,156.59.198.127,4,Hide.me VPN,https://hide.me
-144.48.38.128,144.48.38.255,4,NordVPN + ProtonVPN + Surfshark,
-193.19.205.128,193.19.205.255,4,NordVPN,https://nordvpn.com
-128.14.34.0,128.14.34.255,4,TunnelBear,https://tunnelbear.com
-128.90.104.0,128.90.111.255,4,VyprVPN + Giganews,
-81.92.203.0,81.92.203.127,4,NordVPN,https://nordvpn.com
-146.70.21.0,146.70.21.127,4,NordVPN,https://nordvpn.com
-45.151.45.0,45.151.45.255,4,ProtonVPN,https://protonvpn.com
-187.15.161.0,187.15.161.255,4,NordVPN,https://nordvpn.com
-89.117.42.0,89.117.42.255,4,Surfshark,https://surfshark.com
-98.98.199.0,98.98.199.127,4,Hide.me VPN,https://hide.me
-23.234.96.192,23.234.96.223,4,MullvadVPN,https://mullvad.net
-85.202.81.0,85.202.81.255,4,NordVPN,https://nordvpn.com
-187.15.152.0,187.15.152.255,4,NordVPN,https://nordvpn.com
-37.120.237.128,37.120.237.255,4,NordVPN + PrivateVPN,
-45.137.126.0,45.137.126.255,4,ExpressVPN,https://expressvpn.com
-2.27.116.0,2.27.116.127,4,Windscribe,https://windscribe.com
-45.130.85.0,45.130.85.127,4,PrivateVPN + AzireVPN,
-156.146.62.0,156.146.62.255,4,Surfshark,https://surfshark.com
-87.249.139.176,87.249.139.191,4,Surfshark,https://surfshark.com
-95.181.238.0,95.181.238.127,4,Private Internet Access,https://privateinternetaccess.com
-146.70.59.0,146.70.59.255,4,CyberGhostVPN + Private + Internet + Access,
-181.214.196.0,181.214.196.255,4,NordVPN,https://nordvpn.com
-187.13.183.0,187.13.183.127,4,NordVPN,https://nordvpn.com
-31.6.10.0,31.6.10.63,4,VyprVPN,https://vyprvpn.com
-200.162.155.0,200.162.155.127,4,Private Internet Access,https://privateinternetaccess.com
-23.234.90.224,23.234.90.255,4,MullvadVPN,https://mullvad.net
-158.173.162.0,158.173.162.255,4,ExpressVPN,https://expressvpn.com
-213.232.87.0,213.232.87.255,4,NordVPN,https://nordvpn.com
-193.32.126.0,193.32.126.255,4,MullvadVPN,https://mullvad.net
-186.247.55.0,186.247.55.127,4,NordVPN,https://nordvpn.com
-147.90.18.0,147.90.18.255,4,ExpressVPN,https://expressvpn.com
-194.195.89.0,194.195.89.127,4,NordVPN,https://nordvpn.com
-45.84.39.0,45.84.39.255,4,NordVPN,https://nordvpn.com
-23.234.83.96,23.234.83.127,4,MullvadVPN,https://mullvad.net
-194.32.120.0,194.32.120.255,4,ExpressVPN,https://expressvpn.com
-138.199.12.0,138.199.12.63,4,Surfshark,https://surfshark.com
-98.159.234.0,98.159.235.255,4,Private Internet Access,https://privateinternetaccess.com
-135.136.38.0,135.136.38.255,4,MullvadVPN,https://mullvad.net
-2607:9000:2000:0000:0000:0000:0000:0000,2607:9000:2000:01ff:ffff:ffff:ffff:ffff,6,MullvadVPN + AirVPN,
-2607:9000:0e00:0000:0000:0000:0000:0000,2607:9000:0e00:01ff:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-146.70.114.176,146.70.114.191,4,Surfshark,https://surfshark.com
-158.173.79.0,158.173.79.255,4,Private Internet Access,https://privateinternetaccess.com
-31.13.191.0,31.13.191.255,4,ProtonVPN + NordVPN,
-146.70.168.0,146.70.168.255,4,MullvadVPN,https://mullvad.net
-187.15.172.0,187.15.172.255,4,NordVPN,https://nordvpn.com
-91.196.221.0,91.196.221.255,4,NordVPN,https://nordvpn.com
-216.131.111.128,216.131.111.191,4,IPVanish + Bitdefender + VPN,
-187.14.251.0,187.14.251.255,4,NordVPN,https://nordvpn.com
-187.40.254.0,187.40.254.255,4,NordVPN,https://nordvpn.com
-146.70.129.0,146.70.129.127,4,ProtonVPN + MullvadVPN,
-2001:0ac8:009a:0070:0000:0000:0000:0000,2001:0ac8:009a:007f:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-130.195.221.128,130.195.221.255,4,ProtonVPN,https://protonvpn.com
-149.34.242.0,149.34.242.127,4,Surfshark,https://surfshark.com
-37.120.203.128,37.120.203.255,4,NordVPN,https://nordvpn.com
-155.2.216.0,155.2.216.255,4,Private Internet Access,https://privateinternetaccess.com
-193.107.20.0,193.107.20.127,4,Private Internet Access,https://privateinternetaccess.com
-172.233.21.0,172.233.21.255,4,TunnelBear,https://tunnelbear.com
-84.17.57.64,84.17.57.127,4,Windscribe,https://windscribe.com
-192.200.158.0,192.200.159.255,4,IPVanish,https://ipvanish.com
-216.183.115.0,216.183.115.127,4,NordVPN,https://nordvpn.com
-156.59.26.0,156.59.27.255,4,TunnelBear,https://tunnelbear.com
-186.247.174.0,186.247.174.255,4,NordVPN,https://nordvpn.com
-169.150.218.0,169.150.218.127,4,NordVPN,https://nordvpn.com
-109.204.88.0,109.204.88.127,4,Windscribe,https://windscribe.com
-187.15.102.0,187.15.102.255,4,NordVPN,https://nordvpn.com
-186.247.190.0,186.247.190.255,4,NordVPN,https://nordvpn.com
-2a0d:5600:0144:0020:0000:0000:0000:0000,2a0d:5600:0144:003f:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-95.173.221.0,95.173.221.63,4,Windscribe + ProtonVPN,
-185.191.206.0,185.191.206.127,4,TunnelBear + Norton + VPN + Avast + VPN,
-172.233.72.128,172.233.72.255,4,TunnelBear,https://tunnelbear.com
-45.133.176.0,45.133.176.255,4,ExpressVPN,https://expressvpn.com
-186.247.50.0,186.247.50.127,4,NordVPN,https://nordvpn.com
-23.234.107.128,23.234.107.143,4,MullvadVPN,https://mullvad.net
-23.234.82.192,23.234.82.223,4,MullvadVPN,https://mullvad.net
-143.244.60.128,143.244.60.255,4,Surfshark,https://surfshark.com
-64.44.86.0,64.44.86.255,4,Surfshark,https://surfshark.com
-212.102.46.0,212.102.46.63,4,Surfshark + NordVPN,
-45.8.19.0,45.8.19.255,4,ExpressVPN,https://expressvpn.com
-160.238.37.0,160.238.37.127,4,NordVPN,https://nordvpn.com
-79.127.150.128,79.127.150.255,4,Surfshark + Hotspot + Shield + Touch + VPN,
-146.70.197.0,146.70.197.255,4,MullvadVPN,https://mullvad.net
-2607:5300:0060:1fc0:0000:0000:0000:0000,2607:5300:0060:1fff:ffff:ffff:ffff:ffff,6,Anonine + FrootVPN + VPNTunnel,
-69.167.28.0,69.167.31.255,4,VyprVPN + Giganews,
-174.128.176.0,174.128.176.127,4,TunnelBear,https://tunnelbear.com
-172.105.109.0,172.105.109.127,4,TunnelBear,https://tunnelbear.com
-89.37.66.0,89.37.66.255,4,Surfshark,https://surfshark.com
-187.15.163.0,187.15.163.255,4,NordVPN,https://nordvpn.com
-216.131.122.0,216.131.123.255,4,IPVanish,https://ipvanish.com
-188.95.55.0,188.95.55.63,4,Surfshark + NordVPN,
-5.181.233.64,5.181.233.127,4,CyberGhostVPN + NordVPN + FastestVPN,
-185.201.188.0,185.201.188.255,4,MullvadVPN,https://mullvad.net
-83.229.26.128,83.229.26.255,4,NordVPN,https://nordvpn.com
-91.90.126.0,91.90.126.127,4,Private Internet Access,https://privateinternetaccess.com
-151.247.119.0,151.247.119.255,4,ExpressVPN,https://expressvpn.com
-95.153.32.0,95.153.32.127,4,Windscribe + Ivacy + PureVPN,
-158.173.240.0,158.173.240.255,4,Private Internet Access,https://privateinternetaccess.com
-146.70.123.64,146.70.123.127,4,Windscribe + AirVPN,
-82.47.227.0,82.47.227.255,4,Private Internet Access,https://privateinternetaccess.com
-149.88.104.0,149.88.104.31,4,MullvadVPN,https://mullvad.net
-185.209.198.0,185.209.198.255,4,MullvadVPN,https://mullvad.net
-62.93.167.128,62.93.167.255,4,MullvadVPN + Hotspot + Shield,
-2a0d:5600:0013:0c00:0000:0000:0000:0000,2a0d:5600:0013:0c7f:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-23.234.94.64,23.234.94.95,4,MullvadVPN,https://mullvad.net
-138.199.39.160,138.199.39.191,4,CyberGhostVPN,https://cyberghostvpn.com
-147.90.172.0,147.90.172.255,4,ExpressVPN,https://expressvpn.com
-84.247.50.224,84.247.50.239,4,IPVanish + Bitdefender + VPN,
-187.13.21.0,187.13.21.255,4,NordVPN,https://nordvpn.com
-84.239.33.128,84.239.33.191,4,Private Internet Access,https://privateinternetaccess.com
-187.13.251.0,187.13.251.255,4,NordVPN,https://nordvpn.com
-138.199.10.128,138.199.10.255,4,NordVPN,https://nordvpn.com
-2001:0ac8:0020:0200:0000:0000:0000:0000,2001:0ac8:0020:03ff:ffff:ffff:ffff:ffff,6,MullvadVPN + AirVPN,
-187.14.61.0,187.14.61.255,4,NordVPN,https://nordvpn.com
-185.199.100.0,185.199.100.255,4,NordVPN,https://nordvpn.com
-82.102.28.128,82.102.28.255,4,Hotspot Shield,https://www.hotspotshield.com
-173.239.208.0,173.239.223.255,4,ExpressVPN + Private + Internet + Access,
-169.150.226.0,169.150.226.127,4,NordVPN,https://nordvpn.com
-62.182.98.128,62.182.98.255,4,NordVPN,https://nordvpn.com
+151.240.67.0,151.240.67.255,4,Private Internet Access,https://privateinternetaccess.com
+187.14.253.0,187.14.253.255,4,NordVPN,https://nordvpn.com
+23.234.71.48,23.234.71.63,4,MullvadVPN,https://mullvad.net
+89.222.100.64,89.222.100.71,4,ProtonVPN,https://protonvpn.com
+212.102.46.64,212.102.46.79,4,Surfshark,https://surfshark.com
+23.234.110.160,23.234.110.175,4,MullvadVPN,https://mullvad.net
+135.136.5.0,135.136.5.127,4,Windscribe,https://windscribe.com
+23.234.80.24,23.234.80.31,4,MullvadVPN,https://mullvad.net
 213.254.175.0,213.254.175.255,4,ExpressVPN,https://expressvpn.com
-195.181.161.0,195.181.161.255,4,CyberGhostVPN,https://cyberghostvpn.com
-82.26.199.0,82.26.199.255,4,Surfshark,https://surfshark.com
-45.139.252.0,45.139.252.255,4,Surfshark,https://surfshark.com
-187.14.127.0,187.14.127.255,4,NordVPN,https://nordvpn.com
-146.70.98.0,146.70.98.255,4,ProtonVPN,https://protonvpn.com
-185.195.232.0,185.195.232.255,4,MullvadVPN,https://mullvad.net
-2001:0ac8:0040:0012:0000:0000:0000:0000,2001:0ac8:0040:0012:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-181.214.238.0,181.214.238.255,4,Private Internet Access,https://privateinternetaccess.com
-23.234.92.64,23.234.92.95,4,MullvadVPN,https://mullvad.net
-103.139.178.0,103.139.178.255,4,MullvadVPN,https://mullvad.net
-23.234.112.160,23.234.112.191,4,MullvadVPN,https://mullvad.net
-79.127.130.0,79.127.130.127,4,Hide.me + VPN + AzireVPN,
-91.90.123.128,91.90.123.255,4,ProtonVPN + NordVPN,
-65.20.98.0,65.20.99.255,4,TunnelBear,https://tunnelbear.com
-188.241.177.128,188.241.177.191,4,CyberGhostVPN,https://cyberghostvpn.com
-94.140.11.0,94.140.11.255,4,NordVPN,https://nordvpn.com
-185.172.52.0,185.172.52.255,4,NordVPN,https://nordvpn.com
-82.102.19.128,82.102.19.255,4,NordVPN,https://nordvpn.com
-204.8.98.0,204.8.99.255,4,AirVPN,https://airvpn.org
-185.99.253.128,185.99.253.191,4,IPVanish,https://ipvanish.com
-209.160.115.0,209.160.115.127,4,VyprVPN,https://vyprvpn.com
-187.13.0.0,187.13.0.255,4,NordVPN,https://nordvpn.com
-185.9.16.64,185.9.16.127,4,Surfshark + Hotspot + Shield + ZoogVPN,
-198.44.159.0,198.44.159.127,4,Windscribe + AirVPN,
-154.47.20.0,154.47.20.255,4,CyberGhostVPN + Surfshark,
-212.102.46.64,212.102.46.95,4,Surfshark,https://surfshark.com
-207.204.248.128,207.204.248.255,4,IPVanish + Bitdefender + VPN,
-173.239.252.0,173.239.255.255,4,ExpressVPN,https://expressvpn.com
-187.13.5.0,187.13.5.127,4,NordVPN,https://nordvpn.com
-146.70.10.16,146.70.10.31,4,Private Internet Access,https://privateinternetaccess.com
-23.234.114.32,23.234.114.63,4,MullvadVPN,https://mullvad.net
-23.234.99.112,23.234.99.127,4,MullvadVPN,https://mullvad.net
-185.17.27.96,185.17.27.127,4,NordVPN,https://nordvpn.com
-192.30.89.0,192.30.89.255,4,AirVPN,https://airvpn.org
-187.40.252.0,187.40.252.255,4,NordVPN,https://nordvpn.com
-2a02:6ea0:d802:2100:0000:0000:0000:0000,2a02:6ea0:d802:217f:ffff:ffff:ffff:ffff,6,ProtonVPN,https://protonvpn.com
-45.144.114.0,45.144.114.255,4,NordVPN,https://nordvpn.com
-102.129.173.0,102.129.173.255,4,Private Internet Access,https://privateinternetaccess.com
-87.120.103.240,87.120.103.255,4,Windscribe,https://windscribe.com
-158.173.25.0,158.173.25.255,4,Private Internet Access,https://privateinternetaccess.com
-23.168.216.0,23.168.216.255,4,MullvadVPN,https://mullvad.net
-2a0d:5600:0125:0000:0000:0000:0000:0000,2a0d:5600:0125:007f:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-149.102.246.96,149.102.246.127,4,Surfshark,https://surfshark.com
-185.203.122.0,185.203.122.255,4,NordVPN,https://nordvpn.com
-64.64.116.0,64.64.117.255,4,ExpressVPN,https://expressvpn.com
-200.25.47.96,200.25.47.127,4,TunnelBear,https://tunnelbear.com
-84.239.10.128,84.239.10.191,4,Private Internet Access,https://privateinternetaccess.com
-185.183.105.128,185.183.105.255,4,Windscribe + GooseVPN,
-187.14.243.0,187.14.243.255,4,NordVPN,https://nordvpn.com
-187.15.121.0,187.15.121.255,4,NordVPN,https://nordvpn.com
-181.41.202.0,181.41.202.255,4,Private Internet Access,https://privateinternetaccess.com
-2a02:6ea0:c803:5900:0000:0000:0000:0000,2a02:6ea0:c803:59ff:ffff:ffff:ffff:ffff,6,ProtonVPN,https://protonvpn.com
-82.102.22.128,82.102.22.191,4,Windscribe,https://windscribe.com
-144.48.39.64,144.48.39.127,4,Surfshark,https://surfshark.com
-109.70.150.0,109.70.151.255,4,NordVPN,https://nordvpn.com
-146.70.202.0,146.70.202.127,4,ProtonVPN,https://protonvpn.com
-91.246.178.0,91.246.178.255,4,ExpressVPN,https://expressvpn.com
-207.204.228.0,207.204.228.255,4,IPVanish,https://ipvanish.com
-2a10:0484:0003:0000:0000:0000:0000:0000,2a10:0484:0003:003f:ffff:ffff:ffff:ffff,6,ProtonVPN,https://protonvpn.com
-45.86.202.0,45.86.202.255,4,ExpressVPN,https://expressvpn.com
-172.216.245.0,172.216.245.255,4,Surfshark,https://surfshark.com
-37.19.212.0,37.19.213.255,4,NordVPN,https://nordvpn.com
-143.244.52.0,143.244.53.255,4,Private + Internet + Access + CyberGhostVPN,
-107.149.152.0,107.149.152.255,4,Private Internet Access,https://privateinternetaccess.com
-23.234.98.224,23.234.98.255,4,MullvadVPN,https://mullvad.net
-176.10.107.128,176.10.107.255,4,Hide.me VPN,https://hide.me
-89.117.41.0,89.117.41.127,4,Surfshark,https://surfshark.com
-185.169.255.0,185.169.255.255,4,NordVPN,https://nordvpn.com
-186.247.35.0,186.247.35.255,4,NordVPN,https://nordvpn.com
-2605:9f80:6000:0000:0000:0000:0000:0000,2605:9f80:6000:00ff:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-187.14.108.0,187.14.108.255,4,NordVPN,https://nordvpn.com
-199.127.248.0,199.127.249.255,4,IPVanish,https://ipvanish.com
-146.70.119.0,146.70.119.255,4,MullvadVPN,https://mullvad.net
-146.70.65.128,146.70.65.255,4,Private Internet Access,https://privateinternetaccess.com
-146.70.203.0,146.70.203.63,4,Windscribe,https://windscribe.com
-187.40.227.0,187.40.227.255,4,NordVPN,https://nordvpn.com
-79.127.144.128,79.127.144.255,4,ProtonVPN + Surfshark,
-185.77.218.0,185.77.218.127,4,MullvadVPN,https://mullvad.net
-187.40.224.0,187.40.224.255,4,NordVPN,https://nordvpn.com
-147.90.226.0,147.90.226.255,4,ExpressVPN,https://expressvpn.com
-91.90.44.0,91.90.44.63,4,MullvadVPN,https://mullvad.net
-31.6.58.0,31.6.58.63,4,VyprVPN,https://vyprvpn.com
-45.130.141.0,45.130.141.127,4,CyberGhostVPN,https://cyberghostvpn.com
-87.249.134.0,87.249.134.255,4,MullvadVPN + PureVPN + OVPN + ProtonVPN,
-149.102.227.64,149.102.227.95,4,Windscribe,https://windscribe.com
-2a00:1678:2470:aa80:0000:0000:0000:0000,2a00:1678:2470:aabf:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-69.167.7.0,69.167.7.255,4,VyprVPN + Giganews,
-187.15.90.0,187.15.90.255,4,NordVPN,https://nordvpn.com
-64.238.204.128,64.238.204.255,4,NordVPN,https://nordvpn.com
-2404:f780:0000:0d00:0000:0000:0000:0000,2404:f780:0000:0dff:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-212.102.40.64,212.102.40.95,4,Surfshark,https://surfshark.com
-82.140.187.0,82.140.187.255,4,Surfshark,https://surfshark.com
-196.196.53.32,196.196.53.47,4,CyberGhostVPN,https://cyberghostvpn.com
-212.112.19.64,212.112.19.95,4,CyberGhostVPN,https://cyberghostvpn.com
-187.13.252.0,187.13.252.255,4,NordVPN,https://nordvpn.com
-37.19.197.0,37.19.197.255,4,Private Internet Access,https://privateinternetaccess.com
-79.127.181.0,79.127.181.255,4,Private + Internet + Access + Surfshark + Ivacy + PureVPN,
-23.94.155.0,23.94.155.255,4,ExpressVPN,https://expressvpn.com
-149.88.101.0,149.88.101.255,4,Surfshark + Hotspot + Shield,
-185.225.28.48,185.225.28.63,4,Windscribe,https://windscribe.com
-84.239.17.128,84.239.17.255,4,Private Internet Access,https://privateinternetaccess.com
-217.146.88.0,217.146.95.255,4,NordVPN,https://nordvpn.com
-158.173.101.0,158.173.101.255,4,CyberGhostVPN,https://cyberghostvpn.com
-200.162.149.0,200.162.149.255,4,ExpressVPN,https://expressvpn.com
-169.150.203.192,169.150.203.255,4,Surfshark,https://surfshark.com
-95.211.172.0,95.211.172.255,4,IVPN,https://ivpn.net
-159.148.58.0,159.148.58.127,4,Surfshark,https://surfshark.com
-188.214.125.176,188.214.125.191,4,Private Internet Access,https://privateinternetaccess.com
-2001:0ac8:0031:0520:0000:0000:0000:0000,2001:0ac8:0031:053f:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-185.194.178.0,185.194.179.255,4,ExpressVPN,https://expressvpn.com
-185.81.171.0,185.81.171.127,4,NordVPN,https://nordvpn.com
-158.173.210.0,158.173.210.255,4,ExpressVPN,https://expressvpn.com
-193.37.254.192,193.37.254.255,4,MullvadVPN,https://mullvad.net
-187.15.84.0,187.15.84.255,4,NordVPN,https://nordvpn.com
-146.70.85.128,146.70.85.255,4,Windscribe + Perfect + Privacy,
-149.102.232.0,149.102.232.127,4,CyberGhostVPN + Ivacy + Private + Internet + Access + PureVPN,
-162.19.240.0,162.19.240.255,4,Planet VPN,https://freevpnplanet.com
-147.90.176.0,147.90.176.255,4,Private Internet Access,https://privateinternetaccess.com
-185.28.254.0,185.28.254.127,4,IPVanish + ProtonVPN,
-84.239.12.0,84.239.12.127,4,Private Internet Access,https://privateinternetaccess.com
-173.255.162.0,173.255.162.255,4,IPVanish,https://ipvanish.com
-102.38.199.0,102.38.199.127,4,ProtonVPN,https://protonvpn.com
-66.56.81.0,66.56.81.255,4,Private Internet Access,https://privateinternetaccess.com
-45.134.79.0,45.134.79.127,4,MullvadVPN,https://mullvad.net
-128.1.234.0,128.1.234.127,4,TunnelBear,https://tunnelbear.com
-154.47.16.192,154.47.16.223,4,Private + Internet + Access + CyberGhostVPN,
-187.14.233.0,187.14.233.255,4,NordVPN,https://nordvpn.com
-37.19.210.64,37.19.210.127,4,Private Internet Access,https://privateinternetaccess.com
-202.49.186.0,202.49.186.127,4,NordVPN,https://nordvpn.com
-37.19.223.0,37.19.223.255,4,CyberGhostVPN + NordVPN,
-138.199.50.0,138.199.50.63,4,NordVPN,https://nordvpn.com
-77.111.247.0,77.111.247.255,4,Opera VPN,https://www.opera.com/features/free-vpn
-31.58.38.0,31.58.38.255,4,Private Internet Access,https://privateinternetaccess.com
-179.43.189.0,179.43.189.255,4,MullvadVPN,https://mullvad.net
-79.127.146.0,79.127.146.255,4,ProtonVPN,https://protonvpn.com
-178.249.209.0,178.249.209.127,4,NordVPN,https://nordvpn.com
-155.2.194.0,155.2.194.255,4,Private Internet Access,https://privateinternetaccess.com
-185.65.134.0,185.65.134.255,4,MullvadVPN,https://mullvad.net
-199.127.250.0,199.127.251.255,4,IPVanish,https://ipvanish.com
-62.93.179.128,62.93.179.191,4,Avast VPN,https://www.avast.com/secureline-vpn
-176.110.216.0,176.110.216.255,4,ExpressVPN,https://expressvpn.com
-149.22.80.0,149.22.80.127,4,ProtonVPN,https://protonvpn.com
-79.127.149.64,79.127.149.127,4,ProtonVPN,https://protonvpn.com
-185.137.36.0,185.137.39.255,4,NordVPN,https://nordvpn.com
-167.88.60.224,167.88.60.239,4,Windscribe,https://windscribe.com
-146.70.182.64,146.70.182.127,4,Surfshark,https://surfshark.com
-212.102.35.128,212.102.35.255,4,Surfshark,https://surfshark.com
+2.56.189.112,2.56.189.119,4,Surfshark,https://surfshark.com
+23.234.74.248,23.234.74.255,4,MullvadVPN,https://mullvad.net
+23.234.73.48,23.234.73.63,4,MullvadVPN,https://mullvad.net
+216.203.56.128,216.203.56.159,4,NordVPN,https://nordvpn.com
+95.181.238.160,95.181.238.191,4,CyberGhostVPN,https://cyberghostvpn.com
+45.83.137.0,45.83.137.31,4,ProtonVPN,https://protonvpn.com
+23.234.103.248,23.234.103.255,4,MullvadVPN,https://mullvad.net
+23.234.83.144,23.234.83.159,4,MullvadVPN,https://mullvad.net
+2a02:6ea0:dc06:0000:0000:0000:0000:0000,2a02:6ea0:dc06:0000:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
+64.145.94.0,64.145.94.255,4,Bitdefender VPN + IPVanish,
+83.97.112.0,83.97.112.63,4,Surfshark,https://surfshark.com
+187.14.224.0,187.14.224.255,4,NordVPN,https://nordvpn.com
+74.63.233.64,74.63.233.79,4,TunnelBear,https://tunnelbear.com
+195.210.104.0,195.210.104.255,4,ExpressVPN,https://expressvpn.com
+186.247.171.0,186.247.171.255,4,NordVPN,https://nordvpn.com
+185.113.143.32,185.113.143.39,4,TunnelBear,https://tunnelbear.com
+87.249.138.0,87.249.138.255,4,NordVPN,https://nordvpn.com
+186.247.62.0,186.247.62.63,4,NordVPN,https://nordvpn.com
+37.120.193.224,37.120.193.231,4,Surfshark,https://surfshark.com
+181.215.195.0,181.215.195.255,4,NordVPN,https://nordvpn.com
+193.118.55.16,193.118.55.31,4,Hide.me VPN,https://hide.me
+187.40.244.0,187.40.244.127,4,NordVPN,https://nordvpn.com
+158.173.219.0,158.173.219.127,4,Private Internet Access,https://privateinternetaccess.com
+209.107.214.0,209.107.214.255,4,IPVanish,https://ipvanish.com
+2a02:6ea0:d704:8000:0000:0000:0000:0000,2a02:6ea0:d704:80ff:ffff:ffff:ffff:ffff,6,ProtonVPN,https://protonvpn.com
+149.40.54.0,149.40.54.127,4,Surfshark,https://surfshark.com
+192.227.203.0,192.227.203.255,4,ExpressVPN,https://expressvpn.com
+193.176.85.96,193.176.85.127,4,CyberGhostVPN,https://cyberghostvpn.com
+146.70.83.128,146.70.83.255,4,TorGuard,https://torguard.net
+181.214.238.128,181.214.238.255,4,Private Internet Access,https://privateinternetaccess.com
+89.238.167.128,89.238.167.191,4,AirVPN,https://airvpn.org
+2607:9000:0d00:0016:0000:0000:0000:0000,2607:9000:0d00:0016:ffff:ffff:ffff:ffff,6,ProtonVPN,https://protonvpn.com
+185.147.214.0,185.147.214.255,4,Bitdefender VPN + IPVanish,
+149.245.108.0,149.245.108.255,4,ExpressVPN,https://expressvpn.com
+149.88.19.80,149.88.19.95,4,Surfshark,https://surfshark.com
+193.148.16.0,193.148.16.127,4,Surfshark + ProtonVPN,
+102.129.153.0,102.129.153.255,4,Private Internet Access + CyberGhostVPN,
+156.59.188.144,156.59.188.159,4,TunnelBear,https://tunnelbear.com
+158.173.21.0,158.173.21.255,4,Private Internet Access,https://privateinternetaccess.com
+185.183.104.40,185.183.104.47,4,Surfshark,https://surfshark.com
+213.152.186.0,213.152.187.255,4,AirVPN,https://airvpn.org
+69.167.12.0,69.167.12.255,4,VyprVPN + Giganews,
+216.131.111.0,216.131.111.255,4,IPVanish + Bitdefender VPN,
+173.255.173.0,173.255.173.63,4,Bitdefender VPN + IPVanish,
+84.17.56.0,84.17.57.255,4,CyberGhostVPN + Windscribe + NordVPN,
+2a02:6ea0:e606:3590:0000:0000:0000:0000,2a02:6ea0:e606:3590:ffff:ffff:ffff:ffff,6,ProtonVPN,https://protonvpn.com
+149.88.102.0,149.88.102.127,4,ProtonVPN,https://protonvpn.com
+216.131.116.0,216.131.117.255,4,IPVanish + Bitdefender VPN,
+2001:0ac8:0027:0103:0000:0000:0000:0000,2001:0ac8:0027:0103:ffff:ffff:ffff:ffff,6,Cryptostorm,https://cryptostorm.is
+2606:9580:0103:0013:0000:0000:0000:0000,2606:9580:0103:0013:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
+198.44.135.64,198.44.135.71,4,Windscribe,https://windscribe.com
+2607:9000:0100:0207:0000:0000:0000:0000,2607:9000:0100:0207:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
+62.197.150.0,62.197.150.127,4,Surfshark,https://surfshark.com
+185.200.116.128,185.200.116.255,4,AirVPN + TorGuard,
+178.249.210.16,178.249.210.23,4,ProtonVPN,https://protonvpn.com
+185.159.158.0,185.159.158.255,4,ProtonVPN,https://protonvpn.com
+45.67.99.0,45.67.99.255,4,ExpressVPN,https://expressvpn.com
+165.231.182.128,165.231.182.159,4,CyberGhostVPN,https://cyberghostvpn.com
+149.40.51.0,149.40.51.255,4,NordVPN + PureVPN + ProtonVPN + Hotspot Shield,
+173.244.58.128,173.244.58.191,4,CyberGhostVPN,https://cyberghostvpn.com
+195.86.1.0,195.86.1.127,4,Surfshark + NordVPN,
+2607:9000:3000:0030:0000:0000:0000:0000,2607:9000:3000:003f:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
+149.40.59.64,149.40.59.95,4,PureVPN,https://purevpn.com
+2a00:7142:0001:0001:0000:0000:0000:0000,2a00:7142:0001:0001:ffff:ffff:ffff:ffff,6,Cryptostorm,https://cryptostorm.is
+103.91.194.32,103.91.194.47,4,PureVPN + Ivacy,
+72.10.162.0,72.10.162.7,4,Hide.me VPN,https://hide.me
+198.44.133.64,198.44.133.95,4,AirVPN,https://airvpn.org
+193.37.254.48,193.37.254.55,4,IVPN,https://ivpn.net
 38.248.89.0,38.248.89.255,4,TunnelBear,https://tunnelbear.com
-62.182.99.128,62.182.99.255,4,NordVPN,https://nordvpn.com
-187.40.48.0,187.40.48.255,4,NordVPN,https://nordvpn.com
-172.216.15.0,172.216.15.255,4,Surfshark,https://surfshark.com
-78.110.173.128,78.110.173.191,4,IPVanish,https://ipvanish.com
-194.127.165.0,194.127.165.255,4,MullvadVPN,https://mullvad.net
-2403:7000:4000:1040:0000:0000:0000:0000,2403:7000:4000:104f:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-2a00:1678:2470:1100:0000:0000:0000:0000,2a00:1678:2470:117f:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-146.70.196.0,146.70.196.255,4,MullvadVPN,https://mullvad.net
-187.14.96.0,187.14.96.255,4,NordVPN,https://nordvpn.com
-2001:0ac8:0040:0080:0000:0000:0000:0000,2001:0ac8:0040:00bf:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-79.135.104.0,79.135.104.255,4,ProtonVPN,https://protonvpn.com
-46.246.8.0,46.246.8.255,4,CyberGhostVPN + Private + Internet + Access,
-138.199.62.0,138.199.62.127,4,Surfshark,https://surfshark.com
-187.40.240.0,187.40.240.255,4,NordVPN,https://nordvpn.com
-188.214.125.160,188.214.125.175,4,ProtonVPN,https://protonvpn.com
-191.96.227.160,191.96.227.191,4,CyberGhostVPN,https://cyberghostvpn.com
-187.15.160.0,187.15.160.255,4,NordVPN,https://nordvpn.com
-103.192.80.192,103.192.80.255,4,Surfshark,https://surfshark.com
-146.70.175.0,146.70.175.255,4,Surfshark,https://surfshark.com
-103.214.20.0,103.214.20.63,4,MullvadVPN,https://mullvad.net
-141.255.162.192,141.255.162.255,4,Windscribe,https://windscribe.com
-84.239.25.0,84.239.25.63,4,Private Internet Access,https://privateinternetaccess.com
-154.47.16.96,154.47.16.127,4,Private Internet Access,https://privateinternetaccess.com
-45.154.153.0,45.154.153.255,4,CyberGhostVPN,https://cyberghostvpn.com
-158.173.121.0,158.173.121.255,4,Private Internet Access,https://privateinternetaccess.com
-37.120.210.128,37.120.210.191,4,Windscribe,https://windscribe.com
-146.70.10.0,146.70.10.15,4,CyberGhostVPN,https://cyberghostvpn.com
-188.126.88.0,188.126.88.127,4,CyberGhostVPN,https://cyberghostvpn.com
-31.13.190.0,31.13.190.127,4,AirVPN,https://airvpn.org
-186.247.163.0,186.247.163.255,4,NordVPN,https://nordvpn.com
-128.90.117.0,128.90.117.255,4,VyprVPN + Giganews,
-185.159.157.0,185.159.157.255,4,ProtonVPN,https://protonvpn.com
-169.150.203.128,169.150.203.191,4,NordVPN,https://nordvpn.com
-128.14.216.128,128.14.216.255,4,Hide.me VPN,https://hide.me
-23.234.98.128,23.234.98.143,4,MullvadVPN,https://mullvad.net
-81.17.122.0,81.17.122.127,4,NordVPN,https://nordvpn.com
-187.13.250.0,187.13.250.255,4,NordVPN,https://nordvpn.com
-216.131.118.0,216.131.118.255,4,IPVanish,https://ipvanish.com
-217.19.30.0,217.19.30.255,4,Private Internet Access,https://privateinternetaccess.com
-45.150.5.0,45.150.5.255,4,Surfshark,https://surfshark.com
-212.102.47.0,212.102.47.255,4,NordVPN,https://nordvpn.com
-178.239.165.0,178.239.165.255,4,NordVPN,https://nordvpn.com
-84.239.50.128,84.239.50.191,4,Private Internet Access,https://privateinternetaccess.com
-149.22.85.128,149.22.85.255,4,ProtonVPN + Ivacy + PureVPN,
-84.239.31.0,84.239.31.63,4,Private Internet Access,https://privateinternetaccess.com
-217.138.216.0,217.138.216.127,4,ProtonVPN + Surfshark,
-187.14.234.0,187.14.234.255,4,NordVPN,https://nordvpn.com
-212.32.76.0,212.32.76.255,4,ExpressVPN,https://expressvpn.com
-217.79.116.128,217.79.116.191,4,Avast VPN,https://www.avast.com/secureline-vpn
-130.195.250.64,130.195.250.127,4,ProtonVPN,https://protonvpn.com
-45.144.227.0,45.144.227.255,4,Surfshark,https://surfshark.com
-23.234.91.192,23.234.91.223,4,MullvadVPN,https://mullvad.net
-181.214.206.0,181.214.206.255,4,Private + Internet + Access + CyberGhostVPN,
-158.173.156.0,158.173.156.255,4,CyberGhostVPN,https://cyberghostvpn.com
-185.245.84.32,185.245.84.63,4,Windscribe,https://windscribe.com
-149.22.89.64,149.22.89.127,4,ProtonVPN,https://protonvpn.com
-91.132.137.0,91.132.137.127,4,NordVPN,https://nordvpn.com
-165.73.240.0,165.73.240.255,4,TunnelBear,https://tunnelbear.com
-149.22.95.0,149.22.95.255,4,Private + Internet + Access + NordVPN + ProtonVPN,
-45.88.220.0,45.88.220.127,4,NordVPN,https://nordvpn.com
-23.234.88.32,23.234.88.63,4,MullvadVPN,https://mullvad.net
-207.204.229.0,207.204.229.127,4,IPVanish,https://ipvanish.com
-179.61.240.0,179.61.240.255,4,CyberGhostVPN + Private + Internet + Access,
-186.247.178.0,186.247.178.255,4,NordVPN,https://nordvpn.com
-79.127.149.0,79.127.149.31,4,Windscribe,https://windscribe.com
-217.138.193.192,217.138.193.255,4,Surfshark,https://surfshark.com
-2620:0007:6000:0000:0000:0000:0000:0000,2620:0007:6000:003f:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-138.199.39.128,138.199.39.159,4,Windscribe,https://windscribe.com
-217.138.221.128,217.138.221.255,4,TunnelBear + FastestVPN,
-89.34.98.0,89.34.98.127,4,NordVPN,https://nordvpn.com
-187.40.39.0,187.40.39.127,4,NordVPN,https://nordvpn.com
-62.133.46.0,62.133.46.127,4,CyberGhostVPN,https://cyberghostvpn.com
-194.61.41.0,194.61.41.255,4,ExpressVPN,https://expressvpn.com
-173.239.205.0,173.239.205.255,4,CyberGhostVPN,https://cyberghostvpn.com
-143.244.47.0,143.244.47.255,4,MullvadVPN + NordVPN,
-104.249.59.0,104.249.59.255,4,Windscribe,https://windscribe.com
-104.166.164.0,104.166.165.255,4,TunnelBear,https://tunnelbear.com
-185.92.210.192,185.92.210.255,4,MullvadVPN,https://mullvad.net
-191.96.106.0,191.96.106.255,4,Private Internet Access,https://privateinternetaccess.com
-194.127.172.64,194.127.172.127,4,NordVPN,https://nordvpn.com
-185.156.46.128,185.156.46.255,4,MullvadVPN,https://mullvad.net
-151.240.48.0,151.240.63.255,4,Private Internet Access,https://privateinternetaccess.com
-187.13.6.0,187.13.6.255,4,NordVPN,https://nordvpn.com
-89.187.162.128,89.187.162.191,4,CyberGhostVPN,https://cyberghostvpn.com
-187.15.89.0,187.15.89.255,4,NordVPN,https://nordvpn.com
-84.252.115.0,84.252.115.127,4,ProtonVPN,https://protonvpn.com
+79.142.77.0,79.142.77.127,4,Windscribe + NordVPN,
+194.49.52.128,194.49.52.255,4,ExpressVPN,https://expressvpn.com
+84.233.167.0,84.233.167.255,4,Surfshark + NordVPN + Norton VPN + Hotspot Shield + ProtonVPN,
+147.90.166.0,147.90.166.255,4,ExpressVPN,https://expressvpn.com
+140.174.179.0,140.174.179.127,4,TunnelBear,https://tunnelbear.com
+156.146.35.0,156.146.35.255,4,CyberGhostVPN + NordVPN + Avast VPN,
+147.90.19.0,147.90.19.255,4,ExpressVPN,https://expressvpn.com
+216.247.106.0,216.247.106.255,4,Hotspot Shield + Betternet,
+2001:0ac8:0020:0020:0000:0000:0000:0000,2001:0ac8:0020:002f:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
+38.95.111.128,38.95.111.255,4,Windscribe,https://windscribe.com
+79.127.252.64,79.127.252.71,4,IVPN,https://ivpn.net
+2606:6080:1001:0030:0000:0000:0000:0000,2606:6080:1001:003f:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
+217.138.193.0,217.138.193.255,4,Private Internet Access + CyberGhostVPN + ProtonVPN + Surfshark,
+103.62.50.128,103.62.50.255,4,Windscribe + IPVanish + PureVPN + Ivacy,
+172.94.72.0,172.94.72.31,4,PureVPN,https://purevpn.com
+192.197.201.160,192.197.201.175,4,Windscribe,https://windscribe.com
+173.255.160.0,173.255.161.255,4,IPVanish,https://ipvanish.com
+198.44.142.176,198.44.142.191,4,Windscribe,https://windscribe.com
+74.80.180.216,74.80.180.223,4,Hide.me VPN,https://hide.me
+134.49.74.0,134.49.74.255,4,Private Internet Access,https://privateinternetaccess.com
+149.50.215.192,149.50.215.207,4,Windscribe,https://windscribe.com
+37.120.130.56,37.120.130.63,4,IVPN,https://ivpn.net
+158.173.185.0,158.173.185.255,4,Private Internet Access,https://privateinternetaccess.com
+185.147.213.0,185.147.213.255,4,Bitdefender VPN + IPVanish,
+45.86.211.0,45.86.211.127,4,Surfshark + Hide.me VPN,
+89.34.126.0,89.34.126.255,4,Private Internet Access,https://privateinternetaccess.com
+81.19.222.192,81.19.222.207,4,PureVPN,https://purevpn.com
+185.93.3.192,185.93.3.199,4,IVPN + ProtonVPN,
+172.94.22.0,172.94.22.15,4,PureVPN,https://purevpn.com
+149.34.245.224,149.34.245.239,4,PureVPN,https://purevpn.com
+82.47.226.0,82.47.226.127,4,Private Internet Access,https://privateinternetaccess.com
+172.94.56.0,172.94.56.15,4,PureVPN,https://purevpn.com
+89.187.178.144,89.187.178.151,4,IVPN,https://ivpn.net
+149.102.241.168,149.102.241.175,4,PureVPN,https://purevpn.com
+199.245.56.192,199.245.56.223,4,TunnelBear,https://tunnelbear.com
+68.235.45.0,68.235.45.63,4,Windscribe,https://windscribe.com
+185.253.120.0,185.253.120.255,4,Hotspot Shield,https://www.hotspotshield.com
+200.25.47.96,200.25.47.127,4,TunnelBear,https://tunnelbear.com
+107.182.118.0,107.182.119.255,4,Private Internet Access + CyberGhostVPN,
+173.239.247.0,173.239.247.63,4,CyberGhostVPN,https://cyberghostvpn.com
+158.58.172.0,158.58.172.63,4,TunnelBear,https://tunnelbear.com
+169.150.201.128,169.150.201.191,4,NordVPN + Surfshark,
+5.181.234.0,5.181.234.255,4,NordVPN + OVPN,
+45.128.38.0,45.128.38.255,4,MullvadVPN + TunnelBear + Surfshark,
+91.212.213.128,91.212.213.159,4,Windscribe,https://windscribe.com
+185.221.132.176,185.221.132.183,4,IVPN,https://ivpn.net
+104.37.5.240,104.37.5.255,4,PureVPN,https://purevpn.com
+108.171.102.0,108.171.102.255,4,IPVanish,https://ipvanish.com
+2.27.119.0,2.27.119.127,4,PureVPN + Ivacy,
+108.171.103.0,108.171.103.255,4,IPVanish + Bitdefender VPN,
+45.128.36.128,45.128.36.255,4,TorGuard,https://torguard.net
+89.187.187.128,89.187.187.135,4,Hide.me VPN,https://hide.me
+2a0d:5600:0145:0005:0000:0000:0000:0000,2a0d:5600:0145:0005:ffff:ffff:ffff:ffff,6,Cryptostorm,https://cryptostorm.is
+156.59.195.224,156.59.195.239,4,Hide.me VPN,https://hide.me
+62.93.167.0,62.93.167.255,4,MullvadVPN + Surfshark + NordVPN + Hotspot Shield,
+184.174.5.0,184.174.5.127,4,Hotspot Shield + Betternet,
+188.214.122.0,188.214.122.127,4,CyberGhostVPN + ProtonVPN + Hide.me VPN + Private Internet Access,
+193.9.114.16,193.9.114.23,4,Hotspot Shield,https://www.hotspotshield.com
+103.192.80.0,103.192.80.255,4,NordVPN + Surfshark,
+149.22.95.0,149.22.95.255,4,Private Internet Access + NordVPN + ProtonVPN,
+84.233.178.128,84.233.178.255,4,Avast VPN,https://www.avast.com/secureline-vpn
+138.199.16.0,138.199.16.255,4,NordVPN + Surfshark,
+93.118.41.64,93.118.41.127,4,Surfshark + FastestVPN,
+72.10.160.128,72.10.160.135,4,Hide.me VPN,https://hide.me
+146.185.25.240,146.185.25.255,4,IVPN,https://ivpn.net
+91.240.64.0,91.240.64.15,4,PrivateVPN,https://privatevpn.com
+173.245.217.0,173.245.217.63,4,Bitdefender VPN + IPVanish,
+223.252.16.128,223.252.16.159,4,CyberGhostVPN,https://cyberghostvpn.com
+2001:0ac8:007d:0047:0000:0000:0000:0000,2001:0ac8:007d:0047:ffff:ffff:ffff:ffff,6,Cryptostorm,https://cryptostorm.is
+79.127.130.64,79.127.130.79,4,Hide.me VPN,https://hide.me
+108.171.108.0,108.171.108.255,4,Bitdefender VPN + IPVanish,
+2604:9a00:2010:a0bb:0000:0000:0000:0000,2604:9a00:2010:a0bb:ffff:ffff:ffff:ffff,6,Cryptostorm,https://cryptostorm.is
+156.59.228.48,156.59.228.63,4,Hide.me VPN,https://hide.me
+108.171.104.0,108.171.104.127,4,IPVanish + Bitdefender VPN,
+45.132.194.0,45.132.194.31,4,CyberGhostVPN,https://cyberghostvpn.com
+151.106.8.96,151.106.8.111,4,CyberGhostVPN,https://cyberghostvpn.com
+216.169.140.0,216.169.141.255,4,IPVanish,https://ipvanish.com
+216.151.184.0,216.151.184.63,4,IPVanish,https://ipvanish.com
+146.70.137.0,146.70.137.255,4,TorGuard,https://torguard.net
+169.150.199.0,169.150.199.127,4,Windscribe + ProtonVPN,
+173.245.219.0,173.245.219.127,4,Bitdefender VPN + IPVanish,
+84.33.8.0,84.33.8.15,4,Anonine,https://anonine.com
+91.240.67.0,91.240.67.31,4,PrivateVPN,https://privatevpn.com
+195.78.54.0,195.78.54.127,4,CyberGhostVPN + Private Internet Access,
+128.90.135.0,128.90.135.255,4,VyprVPN + Giganews,
+85.203.39.0,85.203.39.255,4,Windscribe + AirVPN + ProtonVPN,
+176.67.87.0,176.67.87.63,4,Bitdefender VPN + IPVanish,
+95.211.95.24,95.211.95.31,4,IVPN,https://ivpn.net
+135.136.7.0,135.136.7.255,4,Windscribe + PureVPN + Ivacy + NordVPN,
+185.89.250.0,185.89.250.255,4,Hotspot Shield,https://www.hotspotshield.com
+45.148.17.32,45.148.17.47,4,OVPN,https://ovpn.com
+81.92.202.112,81.92.202.119,4,IVPN,https://ivpn.net
+185.255.123.0,185.255.123.127,4,VPN Unlimited + X-VPN,
+92.119.19.0,92.119.19.255,4,NordVPN + Surfshark + Hide.me VPN,
+178.175.129.0,178.175.129.63,4,ExpressVPN + Hide.me VPN + Private Internet Access,
+149.102.232.0,149.102.232.255,4,CyberGhostVPN + Windscribe + Hide.me VPN + PureVPN + Ivacy + Private Internet Access + Hotspot Shield,
+69.16.145.0,69.16.145.255,4,IPVanish + Bitdefender VPN,
+216.131.100.0,216.131.100.127,4,IPVanish,https://ipvanish.com
+89.187.175.0,89.187.175.127,4,NordVPN + Trust.Zone,
+185.99.253.128,185.99.253.191,4,IPVanish,https://ipvanish.com
+2001:067c:2628:0647:0000:0000:0000:0000,2001:067c:2628:0647:ffff:ffff:ffff:ffff,6,Opera VPN,https://www.opera.com/features/free-vpn
+199.127.250.0,199.127.251.255,4,IPVanish,https://ipvanish.com
+146.70.176.128,146.70.176.255,4,TunnelBear + Windscribe + Hotspot Shield,
+198.54.128.0,198.54.128.255,4,Windscribe + AirVPN + Hotspot Shield,
+84.20.26.128,84.20.26.191,4,NordVPN + Surfshark,
+31.171.154.128,31.171.154.143,4,PureVPN + Ivacy,
+45.130.87.0,45.130.87.31,4,PrivateVPN,https://privatevpn.com
+217.138.222.0,217.138.222.255,4,NordVPN + PrivateVPN + Trust.Zone,
+84.20.27.0,84.20.27.63,4,NordVPN + ProtonVPN,
+103.216.198.88,103.216.198.95,4,Betternet,https://www.betternet.co
+103.250.143.0,103.250.143.255,4,VyprVPN + Giganews,
+146.70.182.0,146.70.182.127,4,ProtonVPN + Surfshark,
+95.181.236.0,95.181.236.255,4,CyberGhostVPN + Private Internet Access,
+2a0d:5600:004f:0005:0000:0000:0000:0000,2a0d:5600:004f:0005:ffff:ffff:ffff:ffff,6,Cryptostorm,https://cryptostorm.is
+37.120.154.128,37.120.154.191,4,Hotspot Shield,https://www.hotspotshield.com
+212.102.48.0,212.102.48.127,4,Surfshark + NordVPN,
+162.218.93.0,162.218.93.255,4,Hotspot Shield,https://www.hotspotshield.com
+95.153.32.0,95.153.32.127,4,Windscribe + PureVPN + Ivacy,
+149.88.104.0,149.88.104.255,4,MullvadVPN + Windscribe + Surfshark + Hide.me VPN + Hotspot Shield,
+102.129.145.0,102.129.145.255,4,Private Internet Access + CyberGhostVPN,
+181.214.153.0,181.214.153.127,4,Private Internet Access + CyberGhostVPN,
+146.70.38.0,146.70.38.127,4,CyberGhostVPN + Private Internet Access,
+169.150.197.0,169.150.197.255,4,Surfshark + Windscribe + ProtonVPN,
+146.70.237.128,146.70.237.255,4,ProtonVPN + NordVPN,
+149.50.208.0,149.50.208.127,4,Windscribe + PureVPN + Ivacy,
+173.239.217.0,173.239.217.255,4,Private Internet Access + CyberGhostVPN,
+138.199.6.0,138.199.6.255,4,MullvadVPN + ProtonVPN + Surfshark + NordVPN,
+188.213.34.0,188.213.34.255,4,Hotspot Shield + CyberGhostVPN + Private Internet Access,
+87.101.94.152,87.101.94.159,4,Hotspot Shield,https://www.hotspotshield.com
+156.146.54.0,156.146.54.127,4,Surfshark + ProtonVPN,
+185.242.6.208,185.242.6.215,4,Hotspot Shield,https://www.hotspotshield.com
+185.187.215.0,185.187.215.63,4,Hotspot Shield,https://www.hotspotshield.com
+38.240.225.0,38.240.225.127,4,MullvadVPN + AzireVPN,
+93.177.73.0,93.177.73.255,4,TorGuard,https://torguard.net
+185.223.235.64,185.223.235.79,4,PureVPN + Ivacy,
+154.47.30.0,154.47.30.255,4,CyberGhostVPN + MullvadVPN + Surfshark + PureVPN,
+77.111.246.0,77.111.246.127,4,Opera VPN,https://www.opera.com/features/free-vpn
+37.19.221.0,37.19.221.255,4,MullvadVPN + Surfshark + ProtonVPN,
+51.158.202.192,51.158.202.255,4,Planet VPN,https://freevpnplanet.com
+209.160.115.0,209.160.115.15,4,VyprVPN,https://vyprvpn.com
+104.254.90.128,104.254.90.255,4,AirVPN + IVPN + SmartDNSProxy VPN,
+135.136.30.8,135.136.30.15,4,PureVPN + Ivacy,
+95.177.101.128,95.177.101.191,4,Surfshark + Avast VPN + Norton VPN,
+144.48.39.0,144.48.39.255,4,NordVPN + Surfshark + ProtonVPN,
+2001:4ba0:ffed:0076:0000:0000:0000:0000,2001:4ba0:ffed:0076:ffff:ffff:ffff:ffff,6,Cryptostorm,https://cryptostorm.is
+156.146.45.0,156.146.45.255,4,Surfshark + NordVPN + ProtonVPN,
+135.136.26.64,135.136.26.127,4,PureVPN + Ivacy,
+146.70.34.0,146.70.34.255,4,TorGuard + Trust.Zone,
+169.150.203.0,169.150.203.255,4,MullvadVPN + NordVPN + Surfshark,
+37.19.205.128,37.19.205.255,4,ProtonVPN + Surfshark,
+2001:0ac8:0036:0061:0000:0000:0000:0000,2001:0ac8:0036:0061:ffff:ffff:ffff:ffff,6,Cryptostorm,https://cryptostorm.is
+195.191.219.64,195.191.219.71,4,FastestVPN,https://fastestvpn.com
+89.163.131.160,89.163.131.167,4,Anonine,https://anonine.com
+139.28.218.0,139.28.218.255,4,ProtonVPN + NordVPN + Hotspot Shield + AirVPN,
+103.27.225.0,103.27.225.255,4,VyprVPN + Giganews,
+156.146.61.0,156.146.61.63,4,Norton VPN + Avast VPN,
+95.173.223.0,95.173.223.255,4,MullvadVPN + Windscribe + Surfshark + Norton VPN + PureVPN + Hotspot Shield,
+103.250.142.0,103.250.142.255,4,VyprVPN + Giganews,
+154.47.25.0,154.47.25.127,4,Surfshark + Windscribe,
+188.95.55.0,188.95.55.127,4,Surfshark + NordVPN,
+146.70.57.0,146.70.57.127,4,TorGuard,https://torguard.net
+89.187.182.0,89.187.182.255,4,CyberGhostVPN + NordVPN + Trust.Zone + Surfshark,
+103.27.227.0,103.27.227.255,4,VyprVPN + Giganews,
+146.70.17.128,146.70.17.255,4,NordVPN + Windscribe,
+185.104.184.192,185.104.184.255,4,Surfshark + NordVPN,
+84.233.199.0,84.233.199.255,4,NordVPN + Avast VPN,
+64.31.3.96,64.31.3.111,4,PureVPN + Ivacy,
+37.19.200.0,37.19.200.255,4,MullvadVPN + NordVPN + Surfshark + ProtonVPN,
+84.20.4.0,84.20.4.63,4,Windscribe + NordVPN,
+103.209.254.0,103.209.254.255,4,IPVanish + Bitdefender VPN,
+98.98.171.0,98.98.171.127,4,TunnelBear + Hide.me VPN,
+217.138.162.0,217.138.162.63,4,Private Internet Access + NordVPN,
+43.225.189.0,43.225.189.255,4,Surfshark + MullvadVPN,
+185.156.46.0,185.156.46.255,4,MullvadVPN + Surfshark + ProtonVPN,
+95.181.232.0,95.181.232.255,4,CyberGhostVPN + Private Internet Access,
+84.17.39.128,84.17.39.255,4,CyberGhostVPN + NordVPN,
+103.27.224.0,103.27.224.255,4,VyprVPN + Giganews,
+103.231.88.136,103.231.88.143,4,VPN.ac,https://vpn.ac
+208.91.69.0,208.91.69.255,4,VyprVPN + Giganews,
+178.249.212.128,178.249.212.255,4,NordVPN + ProtonVPN,
+193.56.252.0,193.56.252.255,4,NordVPN + ProtonVPN,
+185.253.97.0,185.253.97.255,4,CyberGhostVPN + Surfshark + TunnelBear + Trust.Zone + Windscribe,
 146.70.49.0,146.70.49.127,4,TorGuard,https://torguard.net
-89.38.227.128,89.38.227.255,4,Surfshark,https://surfshark.com
-23.165.56.0,23.165.56.255,4,MullvadVPN,https://mullvad.net
-62.197.151.0,62.197.151.127,4,Surfshark,https://surfshark.com
-146.70.148.0,146.70.148.127,4,NordVPN,https://nordvpn.com
-187.15.143.0,187.15.143.255,4,NordVPN,https://nordvpn.com
-79.127.164.64,79.127.164.127,4,ProtonVPN,https://protonvpn.com
-193.36.221.0,193.36.221.255,4,ExpressVPN,https://expressvpn.com
-67.215.177.0,67.215.177.127,4,CyberGhostVPN,https://cyberghostvpn.com
-187.14.109.0,187.14.109.255,4,NordVPN,https://nordvpn.com
-46.173.242.0,46.173.242.255,4,ExpressVPN,https://expressvpn.com
-89.35.30.0,89.35.30.255,4,NordVPN,https://nordvpn.com
-37.120.133.0,37.120.133.255,4,MullvadVPN + NordVPN,
-84.20.27.0,84.20.27.31,4,NordVPN,https://nordvpn.com
-23.234.69.192,23.234.69.223,4,MullvadVPN,https://mullvad.net
-195.210.107.0,195.210.107.255,4,ExpressVPN,https://expressvpn.com
-189.1.168.0,189.1.168.127,4,NordVPN,https://nordvpn.com
-146.70.111.64,146.70.111.95,4,Surfshark,https://surfshark.com
-186.247.74.0,186.247.74.127,4,NordVPN,https://nordvpn.com
-143.244.56.0,143.244.56.255,4,NordVPN,https://nordvpn.com
-172.233.90.0,172.233.90.127,4,TunnelBear,https://tunnelbear.com
-130.195.222.0,130.195.222.255,4,TunnelBear,https://tunnelbear.com
-23.234.80.64,23.234.80.95,4,MullvadVPN,https://mullvad.net
-5.62.56.0,5.62.57.255,4,Hide My Ass VPN,https://hidemyass.com
-138.199.59.0,138.199.59.255,4,CyberGhostVPN + OVPN + Private + Internet + Access,
-193.29.107.96,193.29.107.127,4,ProtonVPN,https://protonvpn.com
-193.36.225.0,193.36.225.255,4,ExpressVPN,https://expressvpn.com
-2a02:6ea0:de10:5980:0000:0000:0000:0000,2a02:6ea0:de10:59ff:ffff:ffff:ffff:ffff,6,ProtonVPN,https://protonvpn.com
-187.15.130.0,187.15.130.255,4,NordVPN,https://nordvpn.com
-199.217.105.224,199.217.105.255,4,Windscribe,https://windscribe.com
-61.97.248.0,61.97.248.127,4,Surfshark,https://surfshark.com
-187.13.211.0,187.13.211.255,4,NordVPN,https://nordvpn.com
-38.246.32.0,38.246.32.255,4,TunnelBear,https://tunnelbear.com
-176.113.72.0,176.113.72.255,4,NordVPN,https://nordvpn.com
-194.35.232.0,194.35.232.255,4,NordVPN,https://nordvpn.com
-192.169.121.0,192.169.121.255,4,TunnelBear,https://tunnelbear.com
-151.240.54.0,151.240.54.255,4,Private Internet Access,https://privateinternetaccess.com
-45.133.193.32,45.133.193.63,4,Private Internet Access,https://privateinternetaccess.com
-169.150.197.128,169.150.197.255,4,Windscribe,https://windscribe.com
-173.252.145.0,173.252.145.127,4,NordVPN,https://nordvpn.com
-187.14.120.0,187.14.120.127,4,NordVPN,https://nordvpn.com
-103.214.44.0,103.214.45.255,4,NordVPN + Surfshark + Hide.me + VPN,
-45.248.79.0,45.248.79.255,4,NordVPN + Surfshark,
-187.15.108.0,187.15.108.255,4,NordVPN,https://nordvpn.com
-104.243.245.0,104.243.245.255,4,ExpressVPN,https://expressvpn.com
-187.15.153.0,187.15.153.255,4,NordVPN,https://nordvpn.com
-79.127.182.128,79.127.182.191,4,MullvadVPN,https://mullvad.net
-103.108.92.0,103.108.92.127,4,Windscribe + Hotspot + Shield,
-158.173.241.0,158.173.241.255,4,Private Internet Access,https://privateinternetaccess.com
-193.228.206.128,193.228.206.255,4,NordVPN,https://nordvpn.com
-95.174.64.128,95.174.64.255,4,Surfshark,https://surfshark.com
-2a04:9dc0:0018:0000:0000:0000:0000:0000,2a04:9dc0:0018:007f:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-172.233.89.0,172.233.89.255,4,TunnelBear,https://tunnelbear.com
-187.15.114.0,187.15.114.255,4,NordVPN,https://nordvpn.com
-2a02:6ea0:c041:2200:0000:0000:0000:0000,2a02:6ea0:c041:23ff:ffff:ffff:ffff:ffff,6,ProtonVPN,https://protonvpn.com
-138.199.60.128,138.199.60.255,4,Surfshark,https://surfshark.com
-2001:0ac8:0037:0080:0000:0000:0000:0000,2001:0ac8:0037:00ff:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-178.249.211.64,178.249.211.127,4,MullvadVPN,https://mullvad.net
-103.107.198.128,103.107.198.255,4,Windscribe + NordVPN,
-212.102.45.0,212.102.45.255,4,NordVPN,https://nordvpn.com
-66.56.80.0,66.56.80.255,4,Private Internet Access,https://privateinternetaccess.com
-188.214.122.80,188.214.122.95,4,ProtonVPN,https://protonvpn.com
-89.187.171.128,89.187.171.191,4,CyberGhostVPN,https://cyberghostvpn.com
-38.248.91.0,38.248.91.255,4,TunnelBear,https://tunnelbear.com
-66.179.156.0,66.179.156.127,4,NordVPN,https://nordvpn.com
-87.249.139.0,87.249.139.127,4,NordVPN,https://nordvpn.com
-74.80.181.0,74.80.181.255,4,Windscribe + Hide.me + VPN,
-185.108.107.0,185.108.107.127,4,IPVanish,https://ipvanish.com
-2001:0ac8:0017:0020:0000:0000:0000:0000,2001:0ac8:0017:003f:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-23.234.100.160,23.234.100.191,4,MullvadVPN,https://mullvad.net
-154.47.26.128,154.47.26.255,4,NordVPN,https://nordvpn.com
-194.195.93.0,194.195.93.127,4,NordVPN,https://nordvpn.com
-195.242.212.0,195.242.212.255,4,Surfshark + Cryptostorm,
-85.203.46.0,85.203.46.255,4,Private Internet Access,https://privateinternetaccess.com
-216.246.28.0,216.246.31.255,4,Surfshark,https://surfshark.com
-2a02:6ea0:d70a:0000:0000:0000:0000:0000,2a02:6ea0:d70a:007f:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-23.234.107.144,23.234.107.159,4,MullvadVPN,https://mullvad.net
-84.252.113.0,84.252.113.255,4,ProtonVPN,https://protonvpn.com
-104.233.9.128,104.233.9.255,4,X-VPN,https://xvpn.io
-185.192.70.0,185.192.70.255,4,ExpressVPN,https://expressvpn.com
-149.22.84.0,149.22.84.127,4,ProtonVPN,https://protonvpn.com
-91.124.88.0,91.124.88.255,4,ExpressVPN,https://expressvpn.com
-156.146.33.0,156.146.33.127,4,Surfshark,https://surfshark.com
-87.249.133.0,87.249.133.127,4,Surfshark + ProtonVPN,
-173.239.224.0,173.239.231.255,4,ExpressVPN + Private + Internet + Access,
-107.150.113.0,107.150.113.255,4,TunnelBear,https://tunnelbear.com
-37.0.12.128,37.0.12.255,4,ProtonVPN,https://protonvpn.com
-173.249.218.0,173.249.219.255,4,Windscribe,https://windscribe.com
-187.14.97.0,187.14.97.255,4,NordVPN,https://nordvpn.com
-87.101.94.0,87.101.94.127,4,CyberGhostVPN + Surfshark,
-147.90.21.0,147.90.21.127,4,Private Internet Access,https://privateinternetaccess.com
-37.19.195.128,37.19.195.255,4,NordVPN,https://nordvpn.com
-152.233.16.128,152.233.16.255,4,Windscribe,https://windscribe.com
-188.215.235.0,188.215.235.63,4,CyberGhostVPN + Hide.me + VPN,
-85.190.238.0,85.190.238.255,4,NordVPN,https://nordvpn.com
-212.102.54.0,212.102.54.255,4,Surfshark + NordVPN,
-216.131.112.0,216.131.112.255,4,IPVanish + Bitdefender + VPN,
-109.204.74.0,109.204.74.127,4,Avast + VPN + Hotspot + Shield,
-2001:0ac8:0028:0000:0000:0000:0000:0000,2001:0ac8:0028:007f:ffff:ffff:ffff:ffff,6,AirVPN + Anonine + FrootVPN + VPNTunnel,
-62.197.148.0,62.197.148.127,4,Surfshark,https://surfshark.com
-5.180.62.0,5.180.62.255,4,NordVPN,https://nordvpn.com
-173.245.206.0,173.245.206.255,4,IPVanish + Bitdefender + VPN,
-194.5.82.0,194.5.82.255,4,ExpressVPN,https://expressvpn.com
-37.19.221.64,37.19.221.127,4,Surfshark,https://surfshark.com
-2001:19c0:0001:0000:0000:0000:0000:0000,2001:19c0:0001:003f:ffff:ffff:ffff:ffff,6,Anonine + FrootVPN + VPNTunnel,
-37.120.131.128,37.120.131.255,4,NordVPN + GooseVPN,
-185.242.6.0,185.242.6.255,4,Surfshark + Hotspot + Shield,
-195.80.150.0,195.80.150.127,4,ExpressVPN,https://expressvpn.com
-66.234.159.0,66.234.159.255,4,MullvadVPN + Ivacy + PureVPN,
-2a0d:5600:0006:0114:0000:0000:0000:0000,2a0d:5600:0006:0117:ffff:ffff:ffff:ffff,6,AirVPN,https://airvpn.org
-185.152.67.128,185.152.67.255,4,Windscribe + PrivateVPN,
-2406:d501:000f:0e00:0000:0000:0000:0000,2406:d501:000f:0e3f:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-187.40.34.0,187.40.34.255,4,NordVPN,https://nordvpn.com
-213.139.9.0,213.139.9.255,4,Windscribe + NordVPN + Touch + VPN + Hotspot + Shield,
-64.64.98.0,64.64.98.127,4,CyberGhostVPN,https://cyberghostvpn.com
-187.14.241.0,187.14.241.255,4,NordVPN,https://nordvpn.com
-187.14.88.0,187.14.88.255,4,NordVPN,https://nordvpn.com
-208.85.16.0,208.85.17.255,4,TunnelBear,https://tunnelbear.com
-95.153.31.96,95.153.31.127,4,ProtonVPN,https://protonvpn.com
-185.82.92.0,185.82.92.255,4,Windscribe,https://windscribe.com
-135.136.5.0,135.136.5.255,4,Windscribe + Ivacy + PureVPN,
-45.152.181.0,45.152.181.255,4,NordVPN,https://nordvpn.com
-2a02:6ea0:5e03:0000:0000:0000:0000:0000,2a02:6ea0:5e03:007f:ffff:ffff:ffff:ffff,6,MullvadVPN,https://mullvad.net
-37.46.122.128,37.46.122.255,4,NordVPN,https://nordvpn.com
-185.238.230.0,185.238.231.255,4,ExpressVPN,https://expressvpn.com
-146.70.105.128,146.70.105.255,4,NordVPN,https://nordvpn.com
-23.234.76.32,23.234.76.63,4,MullvadVPN,https://mullvad.net
-185.218.127.0,185.218.127.127,4,NordVPN,https://nordvpn.com
+216.131.112.0,216.131.112.255,4,IPVanish + Bitdefender VPN,
+5.62.33.0,5.62.33.255,4,Norton VPN,https://norton.com/products/norton-vpn
+185.232.20.0,185.232.20.255,4,NordVPN + Hotspot Shield + Touch VPN,
+185.245.84.0,185.245.84.127,4,Windscribe + ProtonVPN + TunnelBear + TorGuard + NordVPN,
+149.102.240.0,149.102.240.255,4,Windscribe + MullvadVPN + Hide.me VPN + PureVPN + Ivacy + Touch VPN + Hotspot Shield,
+84.17.58.0,84.17.58.255,4,CyberGhostVPN + Surfshark,
+146.70.123.0,146.70.123.255,4,Surfshark + Windscribe + PureVPN,
+89.37.173.0,89.37.173.255,4,Surfshark + NordVPN,
+149.102.254.0,149.102.254.127,4,Surfshark + ProtonVPN + NordVPN,
+104.233.9.192,104.233.9.255,4,X-VPN,https://xvpn.io
+184.75.221.128,184.75.221.255,4,AirVPN + IVPN,
+87.249.132.0,87.249.133.255,4,Surfshark + ProtonVPN + Windscribe + NordVPN + CyberGhostVPN,
+149.102.238.128,149.102.238.191,4,PureVPN + Ivacy,
+50.118.222.0,50.118.223.255,4,Private Internet Access + ExpressVPN,
+149.102.251.0,149.102.251.255,4,Windscribe + ProtonVPN + Surfshark + PureVPN + Ivacy,
+196.244.192.0,196.244.192.63,4,ExpressVPN + Windscribe,
+209.234.248.128,209.234.248.255,4,IPVanish + Bitdefender VPN,
+149.102.239.0,149.102.239.255,4,CyberGhostVPN + ProtonVPN + Norton VPN + Hide.me VPN + PureVPN,
+146.70.51.0,146.70.51.255,4,TorGuard + ProtonVPN,
+79.127.129.192,79.127.129.255,4,Avast VPN,https://www.avast.com/secureline-vpn
+181.214.165.0,181.214.165.127,4,X-VPN,https://xvpn.io
+2607:9000:0b00:0006:0000:0000:0000:0000,2607:9000:0b00:0006:ffff:ffff:ffff:ffff,6,AzireVPN,https://azirevpn.com
+82.102.23.0,82.102.23.127,4,TunnelBear + IVPN + IPVanish + Bitdefender VPN,
+84.17.35.0,84.17.35.127,4,CyberGhostVPN + Surfshark,
+37.120.213.0,37.120.213.127,4,NordVPN + FastestVPN,
+2a0d:5600:0024:0000:0000:0000:0000:0000,2a0d:5600:0024:00ff:ffff:ffff:ffff:ffff,6,ProtonVPN + Cryptostorm,
+198.44.138.0,198.44.138.255,4,Windscribe + IVPN,
+46.45.147.192,46.45.147.207,4,Anonine,https://anonine.com
+37.120.213.128,37.120.213.255,4,Windscribe + IVPN + NordVPN,
+37.120.237.128,37.120.237.191,4,NordVPN + PrivateVPN,
+193.19.207.0,193.19.207.255,4,MullvadVPN + Surfshark,
+154.47.29.0,154.47.29.255,4,CyberGhostVPN + Private Internet Access + MullvadVPN + Windscribe + NordVPN,
+81.171.74.0,81.171.74.127,4,Privado,https://privado.com
+146.70.65.0,146.70.65.255,4,Private Internet Access + CyberGhostVPN,
+23.111.78.32,23.111.78.63,4,Anonine,https://anonine.com
+149.88.16.0,149.88.16.255,4,Surfshark + NordVPN,
+63.141.48.0,63.141.48.255,4,Hotspot Shield + Betternet,
+146.70.111.0,146.70.111.127,4,Surfshark + IVPN + AirVPN,
+37.19.196.0,37.19.197.255,4,NordVPN + Private Internet Access + CyberGhostVPN,
+79.127.158.128,79.127.158.159,4,Avast VPN,https://www.avast.com/secureline-vpn
+195.86.5.0,195.86.5.255,4,CyberGhostVPN + Surfshark,
+169.150.218.0,169.150.218.127,4,ProtonVPN + NordVPN,
+37.120.210.64,37.120.210.127,4,Windscribe + NordVPN,
+37.19.210.0,37.19.210.255,4,MullvadVPN + Private Internet Access,
+153.92.40.0,153.92.40.255,4,NordVPN + X-VPN,
+149.88.111.0,149.88.111.255,4,Surfshark + Windscribe,
+31.171.153.0,31.171.153.127,4,ProtonVPN + PureVPN + Ivacy + Norton VPN + Private Internet Access,
+82.47.29.0,82.47.29.255,4,X-VPN,https://xvpn.io
+185.157.163.0,185.157.163.31,4,OVPN,https://ovpn.com
+79.127.166.192,79.127.166.255,4,Avast VPN,https://www.avast.com/secureline-vpn
+104.193.135.0,104.193.135.255,4,MullvadVPN + IVPN + AirVPN,
+146.70.11.0,146.70.11.127,4,CyberGhostVPN + Private Internet Access,
+31.99.202.128,31.99.202.255,4,X-VPN,https://xvpn.io
+2001:067c:2660:0425:0000:0000:0000:0000,2001:067c:2660:0425:ffff:ffff:ffff:ffff,6,Opera VPN,https://www.opera.com/features/free-vpn
+2001:067c:198c:0906:0000:0000:0000:0000,2001:067c:198c:0906:ffff:ffff:ffff:ffff,6,Opera VPN,https://www.opera.com/features/free-vpn
+37.120.149.0,37.120.149.127,4,TunnelBear + NordVPN + Windscribe,
+217.64.148.0,217.64.148.127,4,OVPN,https://ovpn.com
+185.212.171.128,185.212.171.191,4,Windscribe + Surfshark,
+178.249.211.0,178.249.211.255,4,MullvadVPN + NordVPN,
+89.222.112.16,89.222.112.23,4,Norton VPN,https://norton.com/products/norton-vpn
+135.136.0.0,135.136.0.255,4,Windscribe + TunnelBear,
+146.70.242.0,146.70.242.255,4,TunnelBear + Windscribe,
+217.138.213.32,217.138.213.47,4,IVPN + Trust.Zone,
+152.233.8.192,152.233.8.223,4,Avast VPN,https://www.avast.com/secureline-vpn
+185.3.237.0,185.3.237.127,4,Avast VPN,https://www.avast.com/secureline-vpn
+79.127.155.128,79.127.155.255,4,NordVPN + Avast VPN + Ivacy + Norton VPN + PureVPN,
+77.111.247.0,77.111.247.127,4,Opera VPN,https://www.opera.com/features/free-vpn
+45.38.16.128,45.38.16.255,4,Privado,https://privado.com
+149.102.244.0,149.102.244.127,4,PureVPN + ProtonVPN + Hide.me VPN,
+149.40.56.128,149.40.56.191,4,Windscribe + NordVPN,
+194.5.48.0,194.5.48.255,4,Private Internet Access + ExpressVPN,
+82.40.48.8,82.40.48.15,4,X-VPN,https://xvpn.io
+185.219.159.0,185.219.159.127,4,Browsec (Free),https://browsec.com
+209.121.189.0,209.121.189.63,4,Avast VPN,https://www.avast.com/secureline-vpn
+45.130.85.0,45.130.85.15,4,PrivateVPN,https://privatevpn.com
+102.129.255.0,102.129.255.255,4,Betternet + Hotspot Shield,
+130.195.213.64,130.195.213.127,4,Windscribe + PureVPN + Ivacy,
+194.187.251.128,194.187.251.191,4,AirVPN + Windscribe,
+185.157.162.0,185.157.162.15,4,OVPN,https://ovpn.com
+89.187.171.0,89.187.171.255,4,CyberGhostVPN + NordVPN + ProtonVPN,
+193.29.107.0,193.29.107.255,4,ProtonVPN + TunnelBear + Hotspot Shield + IVPN,
+149.50.216.0,149.50.216.255,4,ProtonVPN + Windscribe + Hide.me VPN,
+78.40.108.240,78.40.108.255,4,BlancVPN,https://blancvpn.com
+138.199.63.0,138.199.63.255,4,CyberGhostVPN + NordVPN,
+146.70.10.0,146.70.10.63,4,CyberGhostVPN + Private Internet Access,
+193.187.91.192,193.187.91.207,4,OVPN,https://ovpn.com
+102.129.152.0,102.129.152.255,4,Private Internet Access + CyberGhostVPN,
+141.98.100.0,141.98.100.255,4,CyberGhostVPN + Surfshark + AirVPN + NordVPN,
+149.34.253.128,149.34.253.255,4,ProtonVPN + NordVPN + Surfshark,
+103.253.40.104,103.253.40.111,4,Anonine,https://anonine.com
+89.187.168.0,89.187.168.255,4,Surfshark + CyberGhostVPN + Windscribe,
+213.152.162.128,213.152.162.255,4,AirVPN + NordVPN,
+138.199.60.0,138.199.60.255,4,MullvadVPN + Surfshark + ProtonVPN + PureVPN,
+84.20.18.0,84.20.18.63,4,Windscribe + Hotspot Shield,
+149.102.252.0,149.102.252.127,4,NordVPN + Surfshark,
+203.26.81.0,203.26.81.127,4,Private Internet Access + ExpressVPN,
+185.169.235.0,185.169.235.127,4,Private Internet Access + NordVPN,
+195.158.249.0,195.158.249.255,4,NordVPN + Surfshark,
+84.233.234.0,84.233.234.127,4,PureVPN + Windscribe + ProtonVPN,
+91.90.123.0,91.90.123.255,4,MullvadVPN + ProtonVPN + NordVPN,
+149.88.98.0,149.88.98.255,4,Windscribe + Surfshark + NordVPN + PureVPN,
+94.229.64.208,94.229.64.215,4,VPN.ac,https://vpn.ac
+188.215.235.0,188.215.235.127,4,CyberGhostVPN + ProtonVPN + Hide.me VPN + Private Internet Access,
+143.244.47.0,143.244.47.255,4,MullvadVPN + PureVPN + NordVPN,
+146.70.142.0,146.70.142.255,4,ProtonVPN + TorGuard,
+149.102.237.0,149.102.237.127,4,NordVPN + Windscribe,
+151.240.205.0,151.240.205.255,4,Private Internet Access + CyberGhostVPN,
+103.107.197.0,103.107.197.255,4,Windscribe + NordVPN + PureVPN + IPVanish + Bitdefender VPN + X-VPN,
+82.102.22.0,82.102.22.255,4,TunnelBear + Windscribe + NordVPN,
+147.78.0.64,147.78.0.127,4,VPN Unlimited,https://vpnunlimitedapp.com
+84.233.178.0,84.233.178.127,4,Windscribe + NordVPN + Avast VPN,
+84.247.50.240,84.247.50.255,4,Bitdefender VPN,https://www.bitdefender.com/solutions/vpn.html
+89.124.8.80,89.124.8.87,4,Browsec (Free),https://browsec.com
+146.70.203.0,146.70.203.127,4,IPVanish + Bitdefender VPN + Windscribe,
+91.148.236.64,91.148.236.127,4,Privado,https://privado.com
+149.102.224.0,149.102.224.255,4,Surfshark + ProtonVPN + NordVPN,
+146.70.230.128,146.70.230.255,4,NordVPN + ProtonVPN,
+149.22.80.0,149.22.80.255,4,Windscribe + ProtonVPN + NordVPN,
+146.70.89.0,146.70.89.255,4,TunnelBear + Hotspot Shield,
+68.235.35.128,68.235.35.255,4,AirVPN + Windscribe,
+45.9.250.0,45.9.250.15,4,Hide.me VPN + TorGuard,
+195.242.212.128,195.242.212.255,4,Surfshark + Cryptostorm,
+31.13.191.64,31.13.191.127,4,ProtonVPN + Windscribe,
+87.101.94.64,87.101.94.127,4,CyberGhostVPN + Surfshark,
+154.47.17.0,154.47.17.255,4,NordVPN + ProtonVPN,
+149.102.245.0,149.102.245.255,4,ProtonVPN + Windscribe + NordVPN + Hide.me VPN,
+185.245.87.0,185.245.87.255,4,NordVPN + VPN.ac,
+149.102.235.0,149.102.235.127,4,ProtonVPN + Hide.me VPN,
+79.127.164.0,79.127.164.255,4,ProtonVPN + Surfshark + Norton VPN + Avast VPN,
+149.88.28.0,149.88.28.127,4,NordVPN + Hide.me VPN,
+37.120.153.0,37.120.153.127,4,TorGuard,https://torguard.net
+91.148.245.64,91.148.245.95,4,Privado,https://privado.com
+185.244.214.128,185.244.214.255,4,TunnelBear + NordVPN,
+130.195.250.0,130.195.250.127,4,ProtonVPN + Windscribe,
+176.103.51.128,176.103.51.135,4,Anonine,https://anonine.com
+2a0d:5600:0019:0000:0000:0000:0000:0000,2a0d:5600:0019:003f:ffff:ffff:ffff:ffff,6,ProtonVPN + Cryptostorm,
+79.127.143.0,79.127.143.255,4,Avast VPN,https://www.avast.com/secureline-vpn
+37.19.223.0,37.19.223.255,4,CyberGhostVPN + NordVPN,
+146.70.99.0,146.70.99.255,4,TunnelBear + Windscribe,
+156.146.55.0,156.146.55.255,4,CyberGhostVPN + ProtonVPN + NordVPN + Surfshark,
+37.120.204.0,37.120.204.255,4,NordVPN + Hotspot Shield,
+149.88.20.0,149.88.20.255,4,Surfshark + MullvadVPN + ProtonVPN + NordVPN + Avast VPN + Hide.me VPN,
+149.22.91.0,149.22.91.255,4,MullvadVPN + ProtonVPN + Windscribe + Hide.me VPN + NordVPN,
+138.199.22.128,138.199.22.255,4,Surfshark + Avast VPN + Windscribe,
+79.127.149.0,79.127.149.255,4,MullvadVPN + Windscribe + ProtonVPN + Surfshark,
+45.134.213.0,45.134.213.255,4,CyberGhostVPN + MullvadVPN + Surfshark + PureVPN,
+138.199.10.0,138.199.11.255,4,NordVPN + Private Internet Access,
+178.175.143.128,178.175.143.255,4,Private Internet Access + PureVPN + Ivacy,
+212.102.44.0,212.102.45.255,4,NordVPN + Surfshark + ProtonVPN + Hotspot Shield,
+95.153.31.0,95.153.31.255,4,ProtonVPN + ExpressVPN + Windscribe + PureVPN,
+198.44.156.0,198.44.159.255,4,Windscribe + AirVPN,
+2a06:3040:0000:0000:0000:0000:0000:0000,2a06:3040:0000:0000:ffff:ffff:ffff:ffff,6,Cryptostorm + ProtonVPN,
+140.228.21.0,140.228.21.255,4,CyberGhostVPN + Private Internet Access,
+82.102.31.0,82.102.31.63,4,Surfshark + Windscribe,
+188.214.125.0,188.214.125.255,4,CyberGhostVPN + ProtonVPN + Private Internet Access,
+154.47.16.0,154.47.16.255,4,Private Internet Access + CyberGhostVPN + MullvadVPN + ProtonVPN + NordVPN,
+195.206.105.0,195.206.105.63,4,TorGuard,https://torguard.net
+195.86.24.0,195.86.24.255,4,Surfshark + Windscribe + NordVPN + Avast VPN,
+217.79.116.128,217.79.116.255,4,PureVPN + Avast VPN + Ivacy,
+83.98.222.0,83.98.223.255,4,Private Internet Access + ExpressVPN,
+146.70.198.0,146.70.198.255,4,MullvadVPN + ProtonVPN,
+180.149.231.0,180.149.231.255,4,NordVPN + Surfshark + IVPN,
+37.120.203.128,37.120.203.255,4,NordVPN + Windscribe,
+45.148.6.0,45.148.6.15,4,PrivateVPN,https://privatevpn.com
+162.19.240.224,162.19.240.255,4,Planet VPN,https://freevpnplanet.com
+194.187.251.64,194.187.251.127,4,AirVPN + Astrill,
+45.130.84.0,45.130.84.15,4,PrivateVPN,https://privatevpn.com
+82.102.18.0,82.102.18.255,4,Surfshark + NordVPN + Windscribe,
+45.134.212.0,45.134.212.255,4,MullvadVPN + Surfshark + NordVPN,
+78.159.112.192,78.159.112.255,4,VPN.ac,https://vpn.ac
+149.22.85.0,149.22.85.255,4,ProtonVPN + Windscribe + PureVPN + Ivacy,
+154.47.23.0,154.47.23.255,4,Surfshark + NordVPN + CyberGhostVPN + Avast VPN,
+169.150.226.0,169.150.227.255,4,MullvadVPN + NordVPN + Surfshark + ProtonVPN,
+121.127.43.208,121.127.43.223,4,Hide.me VPN + BlancVPN,
+149.102.227.0,149.102.227.127,4,Windscribe + Surfshark + ProtonVPN,
+149.88.17.0,149.88.17.127,4,NordVPN + Surfshark,
+149.88.22.0,149.88.22.255,4,MullvadVPN + Windscribe + Surfshark + NordVPN,
+154.47.27.0,154.47.27.127,4,CyberGhostVPN + PureVPN + NordVPN + Ivacy,
+149.88.27.0,149.88.27.255,4,Windscribe + ProtonVPN + NordVPN + Hide.me VPN,
+103.214.20.0,103.214.20.255,4,MullvadVPN + Surfshark + ProtonVPN,
+79.127.182.0,79.127.182.255,4,MullvadVPN + ProtonVPN + Windscribe + Surfshark + Hotspot Shield,
+138.199.39.0,138.199.39.255,4,CyberGhostVPN + Windscribe + Avast VPN,
+138.199.21.0,138.199.21.255,4,NordVPN + MullvadVPN + ProtonVPN,
+84.17.41.64,84.17.41.95,4,Surfshark + Astrill,
+82.102.25.0,82.102.25.255,4,Windscribe + PureVPN + TorGuard,
+149.102.234.0,149.102.234.63,4,Norton VPN + Avast VPN,
+146.70.22.0,146.70.22.127,4,CyberGhostVPN + NordVPN,
+146.70.226.0,146.70.226.255,4,TunnelBear + ProtonVPN,
+216.73.163.0,216.73.163.255,4,ExpressVPN + Private Internet Access,
+37.46.115.0,37.46.115.63,4,CyberGhostVPN + ProtonVPN + Private Internet Access + VPN Unlimited,
+152.233.20.0,152.233.20.127,4,Avast VPN + Norton VPN,
+149.50.217.0,149.50.217.255,4,ProtonVPN + NordVPN + Hide.me VPN + PureVPN + Ivacy,
+5.62.35.0,5.62.35.255,4,Norton VPN,https://norton.com/products/norton-vpn
+89.222.103.0,89.222.103.255,4,Surfshark + NordVPN + ProtonVPN + Hotspot Shield,
+143.244.46.0,143.244.46.255,4,Surfshark + NordVPN + OVPN,
+138.199.34.0,138.199.34.255,4,MullvadVPN + ProtonVPN + NordVPN,
+103.216.198.56,103.216.198.63,4,Betternet,https://www.betternet.co
+66.23.205.224,66.23.205.231,4,VPN Unlimited,https://vpnunlimitedapp.com
+169.150.242.0,169.150.242.7,4,Hide.me VPN + IVPN,
+81.171.72.64,81.171.72.95,4,Privado,https://privado.com
+198.54.129.0,198.54.129.127,4,AirVPN + Windscribe + IVPN,
+67.231.16.192,67.231.16.207,4,Anonine,https://anonine.com
+37.120.205.0,37.120.205.255,4,Private Internet Access + Surfshark,
+195.80.150.0,195.80.150.255,4,Private Internet Access + ExpressVPN + Windscribe + CyberGhostVPN + ProtonVPN,
+37.120.210.128,37.120.210.255,4,Windscribe + AirVPN,
+149.102.236.0,149.102.236.255,4,ProtonVPN + NordVPN,
+194.37.98.0,194.37.98.127,4,Surfshark + Betternet,
+149.34.242.0,149.34.243.255,4,Surfshark + CyberGhostVPN + NordVPN + Hide.me VPN + PureVPN + Ivacy,
+5.181.233.0,5.181.233.255,4,CyberGhostVPN + Surfshark + NordVPN + FastestVPN,
+193.187.88.208,193.187.88.223,4,PrivateVPN,https://privatevpn.com
+138.199.56.0,138.199.56.255,4,CyberGhostVPN + NordVPN,
+216.106.183.0,216.106.183.255,4,Planet VPN + X-VPN,
+31.171.155.0,31.171.155.255,4,Private Internet Access + CyberGhostVPN + Windscribe + Hide.me VPN + ProtonVPN,
+152.233.3.0,152.233.3.255,4,Windscribe + Surfshark + Norton VPN + ProtonVPN + Hotspot Shield,
+5.62.20.0,5.62.20.255,4,Norton VPN,https://norton.com/products/norton-vpn
+149.102.230.128,149.102.230.255,4,NordVPN + Surfshark,
+2a02:6ea0:ec01:0000:0000:0000:0000:0000,2a02:6ea0:ec01:0000:ffff:ffff:ffff:ffff,6,AzireVPN,https://azirevpn.com
+84.20.25.0,84.20.25.255,4,Windscribe + NordVPN + Surfshark + Avast VPN,
+46.175.128.192,46.175.128.223,4,Anonine,https://anonine.com
+64.205.93.0,64.205.93.63,4,X-VPN,https://xvpn.io
+31.6.17.0,31.6.17.31,4,VyprVPN,https://vyprvpn.com
+217.138.198.128,217.138.198.255,4,NordVPN + ProtonVPN,
+79.127.183.0,79.127.183.127,4,NordVPN + Hotspot Shield,
+146.70.170.0,146.70.170.255,4,ProtonVPN + Windscribe + PureVPN,
+84.20.16.0,84.20.16.255,4,Windscribe + Surfshark + ProtonVPN + Hotspot Shield + PureVPN,
+149.102.247.0,149.102.247.255,4,Private Internet Access + Surfshark + Hotspot Shield,
+185.224.199.0,185.224.199.63,4,Anonine + VPNSecure,
+188.241.177.0,188.241.177.255,4,CyberGhostVPN + ProtonVPN + Private Internet Access,
+149.102.246.0,149.102.246.255,4,MullvadVPN + Surfshark + NordVPN + Hide.me VPN + Hotspot Shield,
+95.173.221.0,95.173.221.127,4,Windscribe + ProtonVPN,
+116.90.74.0,116.90.74.255,4,NordVPN + ProtonVPN + Bitdefender VPN + IPVanish + X-VPN,
+152.233.16.0,152.233.16.127,4,Norton VPN + Avast VPN,
+45.133.192.0,45.133.193.255,4,Private Internet Access + Windscribe + CyberGhostVPN + Bitdefender VPN + IPVanish + TorGuard + IVPN + ExpressVPN,
+79.127.154.0,79.127.154.63,4,ProtonVPN + PureVPN + Ivacy,
+138.199.52.0,138.199.52.255,4,NordVPN + ProtonVPN,
+149.102.233.176,149.102.233.183,4,Norton VPN,https://norton.com/products/norton-vpn
+146.70.221.0,146.70.221.255,4,Windscribe + ProtonVPN,
+185.217.71.0,185.217.71.255,4,CyberGhostVPN + Avast VPN,
+149.50.212.128,149.50.212.255,4,CyberGhostVPN + Windscribe,
